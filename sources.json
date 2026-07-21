@@ -1,0 +1,220 @@
+[
+  {
+    "name": "BackPork",
+    "type": "github",
+    "owner": "BestPig",
+    "repo": "BackPork"
+  },
+  {
+    "name": "CheatRunner",
+    "type": "github",
+    "owner": "notmaj0r",
+    "repo": "CheatRunner",
+    "tags_fallback": true
+  },
+  {
+    "name": "elfldr",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "elfldr"
+  },
+  {
+    "name": "etaHEN",
+    "type": "github",
+    "owner": "etaHEN",
+    "repo": "etaHEN"
+  },
+  {
+    "name": "ftpsrv",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "ftpsrv"
+  },
+  {
+    "name": "garlic-savemgr",
+    "type": "gitea",
+    "base": "https://git.etawen.dev",
+    "owner": "earthonion",
+    "repo": "garlic-savemgr"
+  },
+  {
+    "name": "HearBridge PS5",
+    "type": "github",
+    "owner": "x-f1reball-x",
+    "repo": "hearbridge-ps5"
+  },
+  {
+    "name": "klogsrv",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "klogsrv"
+  },
+  {
+    "name": "KeepAwake",
+    "type": "github",
+    "owner": "mortyzip",
+    "repo": "keepawake"
+  },
+  {
+    "name": "kstuff",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff"
+  },
+  {
+    "name": "kstuff-lite (drakmor)",
+    "type": "github",
+    "owner": "drakmor",
+    "repo": "kstuff-lite"
+  },
+  {
+    "name": "kstuff-lite (EchoStretch)",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-lite"
+  },
+  {
+    "name": "kstuff-ng",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-ng"
+  },
+  {
+    "name": "kstuff-toggle",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-toggle"
+  },
+  {
+    "name": "nanoDNS",
+    "type": "github",
+    "owner": "drakmor",
+    "repo": "nanoDNS"
+  },
+  {
+    "name": "octet",
+    "type": "github",
+    "owner": "sub0x00001",
+    "repo": "octet"
+  },
+  {
+    "name": "OmniPad-CE",
+    "type": "github",
+    "owner": "jpemendonca",
+    "repo": "OmniPad-CE"
+  },
+  {
+    "name": "onionHEN",
+    "type": "github",
+    "owner": "aydencharles",
+    "repo": "onionHEN"
+  },
+  {
+    "name": "PIZZA-HEN",
+    "type": "github",
+    "owner": "Michele-M-Media",
+    "repo": "PIZZA-HEN"
+  },
+  {
+    "name": "pldmgr",
+    "type": "github",
+    "owner": "itsPLK",
+    "repo": "ps5-payload-manager"
+  },
+  {
+    "name": "ps-patch-system",
+    "type": "github",
+    "owner": "illusionyy",
+    "repo": "ps-patch-system"
+  },
+  {
+    "name": "PS-Game-Patch (patch XML)",
+    "type": "github",
+    "owner": "illusionyy",
+    "repo": "PS-Game-Patch"
+  },
+  {
+    "name": "ps5-app-dumper",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "ps5-app-dumper"
+  },
+  {
+    "name": "ps5-dump-forge",
+    "type": "github",
+    "owner": "quer3q",
+    "repo": "ps5-dump-forge"
+  },
+  {
+    "name": "ps5-linux-loader",
+    "type": "github",
+    "owner": "ps5-linux",
+    "repo": "ps5-linux-loader"
+  },
+  {
+    "name": "ps5-mvfg",
+    "type": "github",
+    "owner": "Swordpdf",
+    "repo": "ps5-mvfg"
+  },
+  {
+    "name": "ps5-patchdl",
+    "type": "github",
+    "owner": "knutwurst",
+    "repo": "ps5-patchdl"
+  },
+  {
+    "name": "ps5-webkit-autoloader",
+    "type": "github",
+    "owner": "itsPLK",
+    "repo": "ps5-webkit-autoloader"
+  },
+  {
+    "name": "ps5-web-file-manager",
+    "type": "github",
+    "owner": "owendswang",
+    "repo": "ps5-web-file-manager"
+  },
+  {
+    "name": "ps5debug-NG",
+    "type": "github",
+    "owner": "OpenSourcereR-dev",
+    "repo": "ps5debug-NG"
+  },
+  {
+    "name": "ps5upload",
+    "type": "github",
+    "owner": "phantomptr",
+    "repo": "ps5upload"
+  },
+  {
+    "name": "PS5-Lapy-JB-Daemon",
+    "type": "github",
+    "owner": "itsPLK",
+    "repo": "PS5-Lapy-JB-Daemon"
+  },
+  {
+    "name": "shsrv",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "shsrv"
+  },
+  {
+    "name": "ShadowMountPlus",
+    "type": "github",
+    "owner": "drakmor",
+    "repo": "ShadowMountPlus"
+  },
+  {
+    "name": "websrv",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "websrv"
+  },
+  {
+    "name": "zftpd",
+    "type": "github",
+    "owner": "seregonwar",
+    "repo": "zftpd"
+  }
+]
