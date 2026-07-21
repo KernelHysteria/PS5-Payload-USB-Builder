@@ -1,0 +1,256 @@
+[
+  {
+    "name": "BackPork",
+    "type": "github",
+    "owner": "BestPig",
+    "repo": "BackPork",
+    "description": "Background payload that mounts a game's fakelib folder over its libraries at launch, so libraries can be replaced without changing game files"
+  },
+  {
+    "name": "CheatRunner",
+    "type": "github",
+    "owner": "notmaj0r",
+    "repo": "CheatRunner",
+    "description": "Web-based cheat trainer, controlled from a browser on port 9999",
+    "tags_fallback": true
+  },
+  {
+    "name": "elfldr",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "elfldr",
+    "description": "ELF loader that keeps running in the background and receives payloads"
+  },
+  {
+    "name": "etaHEN",
+    "type": "github",
+    "owner": "etaHEN",
+    "repo": "etaHEN",
+    "description": "All-in-one homebrew enabler"
+  },
+  {
+    "name": "ftpsrv",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "ftpsrv",
+    "description": "FTP server for moving files, on port 2121"
+  },
+  {
+    "name": "garlic-savemgr",
+    "type": "gitea",
+    "base": "https://git.etawen.dev",
+    "owner": "earthonion",
+    "repo": "garlic-savemgr",
+    "description": "Save manager for backing up, editing and restoring game saves"
+  },
+  {
+    "name": "HearBridge PS5",
+    "type": "github",
+    "owner": "x-f1reball-x",
+    "repo": "hearbridge-ps5",
+    "description": "Plays game and system audio on Bluetooth headphones"
+  },
+  {
+    "name": "klogsrv",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "klogsrv",
+    "description": "Sends the kernel log (/dev/klog) to clients on port 3232"
+  },
+  {
+    "name": "KeepAwake",
+    "type": "github",
+    "owner": "mortyzip",
+    "repo": "keepawake",
+    "description": "Stops the console from going into rest mode while it runs"
+  },
+  {
+    "name": "kstuff",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff",
+    "description": "Kernel patches for running fSELF and fPKG content"
+  },
+  {
+    "name": "kstuff-lite (drakmor)",
+    "type": "github",
+    "owner": "drakmor",
+    "repo": "kstuff-lite",
+    "description": "drakmor's kstuff-lite, with faster fPKG and FSELF handling and startup"
+  },
+  {
+    "name": "kstuff-lite (EchoStretch)",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-lite",
+    "description": "EchoStretch's kstuff-lite, with crypto, FSELF, NPDRM and loader work"
+  },
+  {
+    "name": "kstuff-ng",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-ng",
+    "description": "Next-generation kstuff with FPKG support, FSELF loading and rest-mode handling"
+  },
+  {
+    "name": "kstuff-toggle",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-toggle",
+    "description": "Turns kstuff off after a game launches, to boost homebrew game performance"
+  },
+  {
+    "name": "nanoDNS",
+    "type": "github",
+    "owner": "drakmor",
+    "repo": "nanoDNS",
+    "description": "Small DNS proxy with local overrides for chosen domains"
+  },
+  {
+    "name": "octet",
+    "type": "github",
+    "owner": "sub0x00001",
+    "repo": "octet",
+    "description": "Uses USB controller adapters, receivers and pads as extra virtual DualSense controllers"
+  },
+  {
+    "name": "OmniPad-CE",
+    "type": "github",
+    "owner": "jpemendonca",
+    "repo": "OmniPad-CE",
+    "description": "Uses third-party USB, 2.4 GHz or Bluetooth controllers for players 2 to 4"
+  },
+  {
+    "name": "onionHEN",
+    "type": "github",
+    "owner": "aydencharles",
+    "repo": "onionHEN",
+    "description": "All-in-one HEN and toolbox"
+  },
+  {
+    "name": "PIZZA-HEN",
+    "type": "github",
+    "owner": "Michele-M-Media",
+    "repo": "PIZZA-HEN",
+    "description": "Experimental all-in-one homebrew environment"
+  },
+  {
+    "name": "pldmgr",
+    "type": "github",
+    "owner": "itsPLK",
+    "repo": "ps5-payload-manager",
+    "description": "Web dashboard to manage, import and auto-load payloads"
+  },
+  {
+    "name": "ps-patch-system",
+    "type": "github",
+    "owner": "illusionyy",
+    "repo": "ps-patch-system",
+    "description": "Applies game patches at launch"
+  },
+  {
+    "name": "PS-Game-Patch (patch XML)",
+    "type": "github",
+    "owner": "illusionyy",
+    "repo": "PS-Game-Patch",
+    "description": "Patch XML files for games"
+  },
+  {
+    "name": "ps5-app-dumper",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "ps5-app-dumper",
+    "description": "Dumps app files to a USB drive, with a web interface"
+  },
+  {
+    "name": "ps5-dump-forge",
+    "type": "github",
+    "owner": "quer3q",
+    "repo": "ps5-dump-forge",
+    "description": "Converts and edits game dumps and packages, and transfers files"
+  },
+  {
+    "name": "ps5-linux-loader",
+    "type": "github",
+    "owner": "ps5-linux",
+    "repo": "ps5-linux-loader",
+    "description": "Loads Linux on the PS5 (firmware 3.00-13.60)"
+  },
+  {
+    "name": "ps5-mvfg",
+    "type": "github",
+    "owner": "Swordpdf",
+    "repo": "ps5-mvfg",
+    "description": "Frame generation for games, set up from an in-game menu"
+  },
+  {
+    "name": "ps5-patchdl",
+    "type": "github",
+    "owner": "knutwurst",
+    "repo": "ps5-patchdl",
+    "description": "Downloads and installs official PS4 and PS5 game updates from a browser"
+  },
+  {
+    "name": "ps5-webkit-autoloader",
+    "type": "github",
+    "owner": "itsPLK",
+    "repo": "ps5-webkit-autoloader",
+    "description": "Loads the WebKit exploit and your ELF payloads automatically"
+  },
+  {
+    "name": "ps5-web-file-manager",
+    "type": "github",
+    "owner": "owendswang",
+    "repo": "ps5-web-file-manager",
+    "description": "Web file manager, handy for copying game dumps from USB to internal storage"
+  },
+  {
+    "name": "ps5debug-NG",
+    "type": "github",
+    "owner": "OpenSourcereR-dev",
+    "repo": "ps5debug-NG",
+    "description": "Debugger for inspecting and changing processes and the kernel over TCP"
+  },
+  {
+    "name": "ps5upload",
+    "type": "github",
+    "owner": "phantomptr",
+    "repo": "ps5upload",
+    "description": "Uploads games, apps and homebrew, with file browsing and console management"
+  },
+  {
+    "name": "PS5-Lapy-JB-Daemon",
+    "type": "github",
+    "owner": "itsPLK",
+    "repo": "PS5-Lapy-JB-Daemon",
+    "description": "Handles app jailbreak requests without etaHEN (needs kstuff)"
+  },
+  {
+    "name": "shsrv",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "shsrv",
+    "description": "Telnet-like shell server with basic UNIX-like commands"
+  },
+  {
+    "name": "ShadowMountPlus",
+    "type": "github",
+    "owner": "drakmor",
+    "repo": "ShadowMountPlus",
+    "description": "Automatically mounts and registers game folders and disk images"
+  },
+  {
+    "name": "websrv",
+    "type": "github",
+    "owner": "ps5-payload-dev",
+    "repo": "websrv",
+    "description": "Web server for launching homebrew from a browser"
+  },
+  {
+    "name": "zftpd",
+    "type": "github",
+    "owner": "seregonwar",
+    "repo": "zftpd",
+    "description": "Fast zero-copy FTP server"
+  }
+]
