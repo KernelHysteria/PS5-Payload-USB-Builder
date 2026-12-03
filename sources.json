@@ -50,6 +50,12 @@
     "repo": "kstuff"
   },
   {
+    "name": "kstuff-ng",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-ng"
+  },
+  {
     "name": "kstuff-lite (drakmor)",
     "type": "github",
     "owner": "drakmor",
