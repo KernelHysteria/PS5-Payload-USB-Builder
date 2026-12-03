@@ -1,4 +1,3 @@
-// My personal custom sources used on my system. Rename this file to sources.json and replace the existing one to use these.
 [
   {
     "name": "pldmgr",
@@ -7,10 +6,22 @@
     "repo": "ps5-payload-manager"
   },
   {
+    "name": "kstuff-ng",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-ng"
+  },
+  {
     "name": "kstuff-lite (EchoStretch)",
     "type": "github",
     "owner": "EchoStretch",
     "repo": "kstuff-lite"
+  },
+  {
+    "name": "kstuff-toggle",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-toggle"
   },
   {
     "name": "ShadowMountPlus",
