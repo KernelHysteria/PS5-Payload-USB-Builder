@@ -50,12 +50,6 @@
     "repo": "kstuff"
   },
   {
-    "name": "kstuff-ng",
-    "type": "github",
-    "owner": "EchoStretch",
-    "repo": "kstuff-ng"
-  },
-  {
     "name": "kstuff-lite (drakmor)",
     "type": "github",
     "owner": "drakmor",
@@ -66,6 +60,12 @@
     "type": "github",
     "owner": "EchoStretch",
     "repo": "kstuff-lite"
+  },
+  {
+    "name": "kstuff-ng",
+    "type": "github",
+    "owner": "EchoStretch",
+    "repo": "kstuff-ng"
   },
   {
     "name": "kstuff-toggle",
@@ -86,6 +86,12 @@
     "repo": "onionHEN"
   },
   {
+    "name": "onionHEN",
+    "type": "github",
+    "owner": "aydencharles",
+    "repo": "onionHEN"
+  },
+  {
     "name": "pldmgr",
     "type": "github",
     "owner": "itsPLK",
@@ -98,6 +104,12 @@
     "repo": "ps-patch-system"
   },
   {
+    "name": "PS-Game-Patch (patch XML)",
+    "type": "github",
+    "owner": "illusionyy",
+    "repo": "PS-Game-Patch"
+  },
+  {
     "name": "ps5-app-dumper",
     "type": "github",
     "owner": "EchoStretch",
@@ -108,6 +120,12 @@
     "type": "github",
     "owner": "ps5-linux",
     "repo": "ps5-linux-loader"
+  },
+  {
+    "name": "ps5-mvfg",
+    "type": "github",
+    "owner": "Swordpdf",
+    "repo": "ps5-mvfg"
   },
   {
     "name": "ps5-patchdl",
@@ -126,12 +144,6 @@
     "type": "github",
     "owner": "OpenSourcereR-dev",
     "repo": "ps5debug-NG"
-  },
-  {
-    "name": "PS-Game-Patch (patch XML)",
-    "type": "github",
-    "owner": "illusionyy",
-    "repo": "PS-Game-Patch"
   },
   {
     "name": "PS5-Lapy-JB-Daemon",
