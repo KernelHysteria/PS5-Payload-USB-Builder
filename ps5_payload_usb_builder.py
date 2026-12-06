@@ -95,13 +95,20 @@ DEFAULT_SOURCES = [
 ]
 
 
+# Filled in by load_sources(): which file was read, and whether we had to fall back.
+LOAD_INFO = {"path": None, "error": None, "fallback": False}
+
+
 def load_sources():
     """Load SOURCES from sources.json. Falls back to built-in defaults.
     Always returns the list sorted alphabetically by name (case-insensitive).
+    The outcome (path / error / fallback) is recorded in LOAD_INFO so the GUI
+    can show it - a windowed .exe has no console to print warnings to.
     """
     path = _resource_path("sources.json")
+    LOAD_INFO.update(path=path, error=None, fallback=False)
     try:
-        with open(path, "r", encoding="utf-8") as f:
+        with open(path, "r", encoding="utf-8-sig") as f:
             data = json.load(f)
         if not isinstance(data, list) or not data:
             raise ValueError("sources.json must be a non-empty JSON array")
@@ -110,9 +117,11 @@ def load_sources():
             if not isinstance(s, dict) or "name" not in s or "type" not in s:
                 raise ValueError(f"sources.json[{i}] missing required keys (name, type)")
     except FileNotFoundError:
+        LOAD_INFO.update(error="file not found", fallback=True)
         print(f"[warn] sources.json not found at {path} – using built-in defaults", file=sys.stderr)
         data = list(DEFAULT_SOURCES)
     except Exception as e:  # noqa: BLE001
+        LOAD_INFO.update(error=str(e), fallback=True)
         print(f"[warn] failed to load sources.json ({e}) – using built-in defaults", file=sys.stderr)
         data = list(DEFAULT_SOURCES)
 
@@ -315,14 +324,16 @@ class App(tk.Tk):
         self.after(80, self._poll_queue)
         self.after(180, self.refresh_all)
 
-        # Log where sources came from (helpful when frozen as .exe)
-        src_path = _resource_path("sources.json")
-        if os.path.isfile(src_path):
-            self.after(200, lambda: self.log_msg(
-                f"Loaded {len(SOURCES)} source(s) from {src_path}", "accent"))
+        self.after(200, self._log_source_load)
+
+    def _log_source_load(self):
+        """Tell the user exactly which sources.json was used (and if it failed)."""
+        if LOAD_INFO["fallback"]:
+            self.log_msg(f"sources.json problem ({LOAD_INFO['error']}) at {LOAD_INFO['path']}", "err")
+            self.log_msg(f"Using {len(SOURCES)} BUILT-IN default source(s) instead - "
+                         "your edits are NOT being used until the file is fixed", "err")
         else:
-            self.after(200, lambda: self.log_msg(
-                f"sources.json not found – using {len(SOURCES)} built-in default(s)", "warn"))
+            self.log_msg(f"Loaded {len(SOURCES)} source(s) from {LOAD_INFO['path']}", "accent")
 
     # -- styling -----------------------------------------------------------
 
@@ -524,7 +535,7 @@ class App(tk.Tk):
         self.refresh_btn = ttk.Button(btn_row, text="↻  Refresh",
                                       command=self.refresh_all, style="Ghost.TButton")
         self.refresh_btn.pack(side=tk.LEFT, padx=(0, 6))
-        Tooltip(self.refresh_btn, "Re-fetch release lists from all sources")
+        Tooltip(self.refresh_btn, "Re-read sources.json and re-fetch release lists")
 
         self.add_btn = ttk.Button(btn_row, text="＋  Add Checked → Sequence",
                                   command=self.add_checked_to_sequence, style="Accent.TButton")
@@ -556,10 +567,7 @@ class App(tk.Tk):
         self.tree.bind("<Button-1>", self._on_tree_click)
         self.tree.bind("<<TreeviewOpen>>", self._on_tree_open)
 
-        for s in SOURCES:
-            node = self.tree.insert("", "end", text=f"  {s['name']}", open=False,
-                                    values=("loading…",))
-            self.node_data[node] = {"kind": "source", "source": s}
+        self._populate_sources()
 
         # ── RIGHT panel: sequence + build ───────────────────────────────
         right_card = ttk.Frame(root_pane, style="Card.TFrame")
@@ -723,7 +731,25 @@ class App(tk.Tk):
 
     # -- fetching releases -------------------------------------------------
 
+    def _populate_sources(self):
+        for s in SOURCES:
+            node = self.tree.insert("", "end", text=f"  {s['name']}", open=False,
+                                    values=("loading…",))
+            self.node_data[node] = {"kind": "source", "source": s}
+
+    def _reload_sources(self):
+        """Re-read sources.json and rebuild the tree (so edits apply without restart)."""
+        SOURCES[:] = load_sources()
+        self.tree.delete(*self.tree.get_children(""))
+        self.node_data = {}   # sequence items hold their own copies, so this is safe
+        self.checked = {}
+        self._populate_sources()
+        self._log_source_load()
+
     def refresh_all(self):
+        if getattr(self, "_did_first_refresh", False):
+            self._reload_sources()
+        self._did_first_refresh = True
         self._set_status("Refreshing sources…")
         self.refresh_btn.configure(state="disabled")
         total = sum(1 for d in self.node_data.values() if d.get("kind") == "source")
