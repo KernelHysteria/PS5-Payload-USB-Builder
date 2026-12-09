@@ -92,6 +92,12 @@
     "repo": "nanoDNS"
   },
   {
+    "name": "nexHEN",
+    "type": "github",
+    "owner": "ItsJokerZz",
+    "repo": "nexHEN"
+  },
+  {
     "name": "octet",
     "type": "github",
     "owner": "sub0x00001",
