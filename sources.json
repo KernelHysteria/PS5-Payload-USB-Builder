@@ -182,6 +182,12 @@
     "repo": "ps5-web-file-manager"
   },
   {
+    "name": "PSWloader",
+    "type": "github",
+    "owner": "mr-Native",
+    "repo": "PSWloader"
+  },
+  {
     "name": "ps5debug-NG",
     "type": "github",
     "owner": "OpenSourcereR-dev",
