@@ -107,6 +107,13 @@
     "description": "Small DNS proxy with local overrides for chosen domains"
   },
   {
+    "name": "nexHEN",
+    "type": "github",
+    "owner": "ItsJokerZz",
+    "repo": "nexHEN",
+    "description": "A homebrew enabler for PS4 and PS5 with various features"
+  },
+  {
     "name": "octet",
     "type": "github",
     "owner": "sub0x00001",
